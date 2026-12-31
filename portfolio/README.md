@@ -1,6 +1,6 @@
 # Noah Aniah
 
-Electrical engineer and project manager. Founder and Managing Director of Higher Circuit Professionals (HCP), an electrical and solar infrastructure company in Calabar, Nigeria.
+Electrical and Electronic Engineer and Technical Project Manager with experience in engineering project delivery, solar infrastructure, embedded systems, industrial automation, and digital product development. Skilled at coordinating technical teams and turning ideas into practical, technology-driven solutions.
 
 I design engineering systems and I plan the work needed to deliver them.
 
